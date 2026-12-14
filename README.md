@@ -1,6 +1,6 @@
 # AI Agent
 
-A focused AI chat experience built with Next.js, React, and Tailwind CSS.
+AI Agent is a lightweight, browser-based chat application that helps users interact with an AI assistant through a clean and responsive interface. It is built with Next.js, React, and Tailwind CSS, and it can connect to a live AI model using an OpenAI API key.
 
 ## Getting started
 
